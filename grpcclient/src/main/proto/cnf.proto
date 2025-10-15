@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "org.alexspeal.grpcserver";
+option java_outer_classname = "FibProto";
+
+service MathService {
+  rpc GetFibonacci (FibRequest) returns (FibReply) {}
+}
+
+message FibRequest {
+  int32 n = 1;
+}
+
+message FibReply {
+  repeated int64 sequence = 1;
+}

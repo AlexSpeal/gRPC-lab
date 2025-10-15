@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: grpc-server
+
+server:
+  port: 8090
+
+grpc:
+  server:
+    port: 9090
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui
